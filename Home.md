@@ -1,4 +1,4 @@
-Installing PHP w/o Homebrew
+# Installing PHP w/o Homebrew
 
 Install from http://php-osx.liip.ch/ 
 
