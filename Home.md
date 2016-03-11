@@ -18,4 +18,6 @@ After this modification, my PHP finally loaded the correct PHP installation. Tha
 
 To see all the hidden files in your mac, simply toggle the TRUE | FALSE attribute in the command:
 
-    defaults write com.apple.finder AppleShowAllFiles TRUE
+    defaults write com.apple.finder AppleShowAllFiles TRUE, killall Finder
+
+
