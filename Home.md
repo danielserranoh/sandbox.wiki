@@ -1,6 +1,8 @@
-# Installing PHP 7.0 w/o Homebrew in OSX 10.11 aka "El Capitan"
+### Installing PHP 7.0 w/o Homebrew in OSX 10.11 aka "El Capitan"
 
-Install from http://php-osx.liip.ch/ 
+Install php7.0 from http://php-osx.liip.ch/ The command line is:
+
+    curl -s http://php-osx.liip.ch/install.sh | bash -s 7.0
 
 OS X Server loads it's own custom .conf file before it loads the Apache httpd.conf The server file is located:
 
@@ -19,5 +21,4 @@ After this modification, my PHP finally loaded the correct PHP installation. Tha
 To see all the hidden files in your mac, simply toggle the TRUE | FALSE attribute in the command:
 
     defaults write com.apple.finder AppleShowAllFiles TRUE, killall Finder
-
 
