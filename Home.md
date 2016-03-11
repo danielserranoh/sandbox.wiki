@@ -17,4 +17,5 @@ Then add in the correct path (which should already be installed if you have inst
 After this modification, my PHP finally loaded the correct PHP installation. That being said, if things go wonky, it may be because OS X is made to work off the native installation of PHP at the time of OS X installation. To revert, just undo the change above.
 
 To see all the hidden files in your mac, simply toggle the TRUE | FALSE attribute in the command:
+
     defaults write com.apple.finder AppleShowAllFiles TRUE
