@@ -2,7 +2,7 @@
 
 Install php7.0 from http://php-osx.liip.ch/ The command line is:
 
-    curl -s http://php-osx.liip.ch/install.sh | bash -s 7.0
+    $ curl -s http://php-osx.liip.ch/install.sh | bash -s 7.0
 
 OS X Server loads it's own custom .conf file before it loads the Apache httpd.conf The server file is located:
 
@@ -18,12 +18,12 @@ Then add in the correct path (which should already be installed if you have inst
 
 After this modification, my PHP finally loaded the correct PHP installation. That being said, if things go wonky, it may be because OS X is made to work off the native installation of PHP at the time of OS X installation. To revert, just undo the change above.
 
-It might be a good idea to restar the apache server to see the changes and reload the .conf file.
+It might be a good idea to restar the apache server to see the changes and reload the .conf file. The command line in the Terminal is:
 
-    sudo apachectl restart
+    $ sudo apachectl restart
 
 -----
 
-To see all the hidden files in your mac, simply toggle the TRUE | FALSE attribute in the command:
+To see all the hidden files in your mac, simply toggle the TRUE | FALSE attribute in the command line:
 
-    defaults write com.apple.finder AppleShowAllFiles TRUE, killall Finder
+    $ defaults write com.apple.finder AppleShowAllFiles TRUE, killall Finder
