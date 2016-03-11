@@ -10,11 +10,11 @@ OS X Server loads it's own custom .conf file before it loads the Apache httpd.co
 
 When you open this file, you have to comment out this line like so:
 
-    #LoadModule php5_module libexec/apache2/libphp7.so
+    #LoadModule php5_module libexec/apache2/libphp5.so
 
 Then add in the correct path (which should already be installed if you have installed via the http://php-osx.liip.ch/ link):
 
-    LoadModule php5_module /usr/local/php5/libphp5.so
+    LoadModule php5_module /usr/local/php5/libphp7.so
 
 After this modification, my PHP finally loaded the correct PHP installation. That being said, if things go wonky, it may be because OS X is made to work off the native installation of PHP at the time of OS X installation. To revert, just undo the change above.
 
