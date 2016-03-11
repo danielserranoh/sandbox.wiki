@@ -1,4 +1,4 @@
-# Installing PHP w/o Homebrew
+# Installing PHP 7.0 w/o Homebrew in OSX 10.11 aka "El Capitan"
 
 Install from http://php-osx.liip.ch/ 
 
