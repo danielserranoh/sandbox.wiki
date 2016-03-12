@@ -1,5 +1,5 @@
 This is a tutorial intended to document what I learnt while trying to set up a Front End development environment in my Mac Mini. For whatever reason I decided to install OSX Server in the computer. I realised soon after that there is little to no documentation on how differently most things have to be configured compared to a fresh OSX install.
 
-I was trying to familiarise my self with several tools, and as a result I decided to take a different path than the obvious one found in most tutorials. OSX kind of forced me to do so. As a result, I refused to use Homebrew, as i was wary that these package manager will work with OSX out of the box. turns out I was right.
+I was trying to familiarise my self with several tools, and as a result I decided to take a different path than the obvious one found in most tutorials. OSX kind of forced me to do so. As a result, I refused to use Homebrew, as I was wary that these package manager will work with OSX Server out of the box. Turns out I was right.
 
 Although it might seem counter intuitive, setting up the environment with OSX Server is not so hard after all. There are some tricks and quirks though.
